@@ -1,0 +1,31 @@
+# 数据集
+datafile/
+datafile.tar.gz
+
+# 日志
+logs/
+logs-1/
+
+# 本地实验/备份文件
+HGBTree/HGB+-Tree_OPT.h
+HGBTree/*recovery*
+
+# 编辑器 / IDE
+.vscode/
+
+# 第三方依赖：Intel PCM（请自行 clone https://github.com/intel/pcm.git）
+pcm/
+
+# 编译产物
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile.cmake
+*.o
+*.obj
+*.a
+*.so
+*.so.*
+*.out
+nvmkv
+nvmkv_recovery
